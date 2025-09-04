@@ -1,0 +1,331 @@
+<x-header />
+        <div class="container-fluid banner">
+        </div>
+        <div class="container-fluid profil pt-5 pb-5">
+            <div class="container text-center">
+              <h2 class="display-3" id="profil">Profil Sekolah</h2>
+              <img src="profil/kplsekolah.jpg" alt="sejarah sekolah" width="300" height="300"
+             class="round-full shadow-lg" style="border-radius: 50%; object-fit: cover;">
+              <h6 class="display-3" id="profil">Sejarah</h6>
+              <p>Sejalan dengan Program Pemerintah dibidang pendidikan Menengah Kejuruan pada saat itu yakni pemerataan akses ditambah pula dengan banyaknya keinginan masyarakat yang mengharapkan adanya SMK Negeri di daerah Kecamatan Purbaratu Kota  Tasikmalaya, terutama untuk menampung tamatan dari SLTP yang ingin melanjutkan ke SMK maka beberapa tokoh masyarakat, unsur pejabat pemerintah di Kecamatan Purbaratu Kota Tasikmalaya mengusulkan kepada pemerintah Kota Tasikmalaya dan Pemerintah Provinsi Jawa Barat, agar berdirinya SMK Negeri di Kecamatan Purbaratu Kota Tasikmalaya.
+                Setelah melalui perjuangan yang sangat panjang dari berbagai pihak khususnya Disdik Kota Tasikmalaya dan pihak-pihak terkait lainnya sesuai prosedur dan ketentuan yang berlaku pada waktu itu dengan mengucapkan syukur Alhamdulillah akhirnya pada tahun pelajaran 2010/2011 SMK Negeri 4 Tasikmalaya mulai berdiri, pada awalnya membuka Kompetensi Keahlian Teknik Komputer dan Jaringan dengan pendaftar peserta Didik Baru pada waktu itu berjumlah 44 orang. Pada awalnya tempat belajar menumpang di SMP Negeri 17 Kota Tasikmalaya, dan sekolah induknya adalah SMK Negeri 2 Kota Tasikmalaya, Untuk Tenaga pendidik dan Tenaga Kependidikan masih dibantu sepenuhnya oleh kedua sekolah tersebut.
+
+Pada tahun 2012 keluarlah surat Izin Pendirian berdasarkan keputusan kepala Badan Pelayanan Perizinan Terpadu Kota Tasikmalaya No. 420/9/SK-BPPT/2012 Tanggal 06 Februari 2012.
+              </p>
+        </div>
+            </div>
+            <!-- SECTION VISI MISI -->
+             <div class="row">
+              <div class="col-12">
+                <div class="card">
+                  <div class="card-header text-center bg-dark-subtle">Visi</div>
+                    <div class="card-body text-center">Terwujudnya Lulusan yang Cerdas, Aktif, Kompetitif, Adaptif dan Produktif Berlandaskan Iman dan Taqwa</div>
+                  </div>
+                </div>
+              </div>
+             <div class="row my-5">
+              <div class="col-12">
+                <div class="card">
+                  <div class="card-header text-center bg-dark-subtle">Misi</div>
+                    <div class="card-body ">1.Menyiapkan Sumber Daya Manusia yang cerdas dan kompeten baik hardskill maupun softskill.<br>
+2.Meningkatkan dan mengembangkan aktifitas serta kreatifitas seluruh warga sekolah dalam berbagai kegiatan positif.<br>
+3.Mewujudkan manajemen pengelolaan yang efektif, efesien, transparan, akuntabel dan layanan prima.<br>
+4.Menumbuhkan dan mengembangkan potensi dan kemampuan Sumber Daya Manusia yang berdaya saing tinggi melalui berbagai kegiatan akademik maupun non akademik.<br>
+5.Menyelenggarakan berbagai program kegiatan dalam upaya meningkatkan Sumber Daya Manusia yang mampu menyesuaikan dengan perkembangan.<br>
+6.Mengembangkan sarana prasarana dan lingkungan sekolah yang menyenangkan sebagai wadah menumbuhkembangkan daya kreasi dan inovasi untuk menghasilkan produk teknologi tepat guna.<br>
+7.Membangun jiwa wirausaha yang handal melalui pembelajaran Teaching Factory (TEFA) dan Kelas Industri.<br>
+8.Menjalin dan mengembangkan kemitraan dengan Industri dan Dunia Kerja (IDUKA) serta lembaga lainnya yang relevan.<br>
+9.Menanamkan dan membudayakan sikap dan perilaku yang baik pada aktivitas di sekolah maupun dalam kehidupan sehari-hari.</div>
+                  </div>
+                </div>
+              </div>
+             
+    
+            <!-- TUTUP SECTION VISI MISI -->
+            <!-- SECTION IDENTITAS -->
+             <div class="row">
+              <div class="col-12">
+                <div class="card">
+                  <div class="card-header text-center bg-dark-subtle">IDENTITAS SEKOLAH MENENGAH KEJURUAN NEGERI 4 TASIKMALAYA</div>
+                  <table class="table">
+                    <tr>
+                      <th>a.</th>
+                      <th>Nama Sekolah</th>
+                      <th>:</th>
+                      <th>SMK NEGERI 4 KOTA TASIKMALAYA</th>
+                    </tr>
+                    <tr>
+                      <th>b.</th>
+                      <th>NP SN</th>
+                      <th>:</th>
+                      <th>20276063</th>
+                    </tr>
+                    <tr>
+                      <th>c.</th>
+                      <th>Nomor Statistik Sekolah</th>
+                      <th>:</th>
+                      <th>401327810004</th>
+                    </tr>
+                    <tr>
+                      <th>d.</th>
+                      <th>Alamat</th>
+                      <th>:</th>
+                      <th></th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Jalan</th>
+                      <th>:</th>
+                      <th>Jl Depok RT 02 RW 05</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Kelurahan</th>
+                      <th>:</th>
+                      <th>Sukamenak</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Kecamatan</th>
+                      <th>:</th>
+                      <th>Purbaratu</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Kota</th>
+                      <th>:</th>
+                      <th>Tasikmalaya</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Provinsi</th>
+                      <th>:</th>
+                      <th>Jawa Barat</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Telp / Faks</th>
+                      <th>:</th>
+                      <th>(0265) 7528981</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Website</th>
+                      <th>:</th>
+                      <th><a href="https://www.smkn4-tsm.sch.id/">www.smkn4-tsm.sch.id</a></th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>E-Mail</th>
+                      <th>:</th>
+                      <th><a href="">info@smkn4-tsm.sch.id</a></th>
+                    </tr>
+                    <tr>
+                      <th>e.</th>
+                      <th>Pendirian</th>
+                      <th>:</th>
+                      <th></th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Tahun Berdiri/Beroperasi</th>
+                      <th>:</th>
+                      <th>2010</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Nomor SK Pendirian</th>
+                      <th>:</th>
+                      <th>420/9/SK-BPPT/2012</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Tanggal</th>
+                      <th>:</th>
+                      <th>06 Februari 2012</th>
+                    </tr>
+                    <tr>
+                      <th>f.</th>
+                      <th>Lahan/Bangunan</th>
+                      <th>:</th>
+                      <th></th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Kepemilikan</th>
+                      <th>:</th>
+                      <th>Pemerintah Daerah</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Status Tanah</th>
+                      <th>:</th>
+                      <th>Sertifikat Hak Milik</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Luas Tanah</th>
+                      <th>:</th>
+                      <th>13.229 m2</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Status Bangunan	</th>
+                      <th>:</th>
+                      <th>Milik Pemerintah</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Luas Bangunan</th>
+                      <th>:</th>
+                      <th>2400 m2</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Nomor Rekening</th>
+                      <th>:</th>
+                      <th>010001001048306</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Nama Bank</th>
+                      <th>:</th>
+                      <th>BRI Cabang Tasikmalaya</th>
+                    </tr>
+                    <tr>
+                      <th>g.</th>
+                      <th>Akgreditasi</th>
+                      <th>:</th>
+                      <th></th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>No Sertifikat</th>
+                      <th>:</th>
+                      <th><a href="https://bansm.kemdikbud.go.id/sispena/sertifikat_sekolah/signed/SERTIFIKAT_20276063_signed.pdf">782/BAN-S/M/SK/2019</a></th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Oleh</th>
+                      <th>:</th>
+                      <th><a href="https://bansm.kemdikbud.go.id/">BAN-S/M</a></th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Berlaku Sampai</th>
+                      <th>:</th>
+                      <th>17 September 2024</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Nilai</th>
+                      <th>:</th>
+                      <th>A (UNGGUL) dengan Nilai 92<br>
+Nilai Satuan Pendidikan : 92<br>
+Prog. Keahlian Teknik Otomotif : 91<br>
+Prog. Keahlian Teknik Komputer dan Informatika : 92</th>
+                    </tr>
+                    <tr>
+                      <th>h.</th>
+                      <th>Kepala Sekolah</th>
+                      <th>:</th>
+                      <th></th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Nama</th>
+                      <th>:</th>
+                      <th>Kurniawan, S.Pd, M.Pd.</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>NIP</th>
+                      <th>:</th>
+                      <th>19720809 199702 1 002</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Pangkat/Golongan</th>
+                      <th>:</th>
+                      <th>Pembina IV/b</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>No SK Pengangkatan</th>
+                      <th>:</th>
+                      <th>821.2/Kep.373-BKD/2020</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Tanggal</th>
+                      <th>:</th>
+                      <th>10 Juli 2020</th>
+                    </tr>
+                  </table>
+                </div>
+              </div>
+             </div>
+            <!-- TUTUP SECTION IDENTITAS -->
+
+            <!-- SECTION JURUSAN -->
+             <div class="row my-5">
+              <div class="col-12">
+                <div class="row text-center">
+                  <div class="col-4">
+                    <div class="card bg-danger-subtle">
+                      <div class="card-body ">
+                        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/tbsm.5YZNeyvV.png"  width="25%" height="100">
+                        <h2>TBSM</h2>
+                        <p>Teknik dan Bisnis Sepeda Motor</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="card bg-success-subtle">
+                      <div class="card-body ">
+                         <img src="https://smkn4tsm-frida.vercel.app/_nuxt/pplg.DhbRSnK2.png"  width="25%" height="100">
+                        <h2>PPLG</h2>
+                        <p>Pengembangan Perangkat Lunak & Gim</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <div class="card bg-primary-subtle">
+                      <div class="card-body">
+                        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/tjkt.XeO8V4_I.png"  width="25%" height="100">
+                        <h2>TJKT</h2>
+                        <p>Teknik Jaringan Komputer & Telekomunikasi</p>
+                      </div>
+                    </div>
+                  </div>
+                 </div>
+               </div>
+             </div>
+                  
+             <div class="row my-5">
+              <div class="col-12">
+                <div class="row text-center">
+                  <div class="col-6">
+                    <div class="card bg-warning-subtle">
+                      <div class="card-body">
+                        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/dkv.Btdc-HP2.png"  width="20%" height="100">
+                        <h2>DKV</h2>
+                        <p>Desain Komunikasi Visual</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-6">
+                    <div class="card bg-secondary-subtle">
+                      <div class="card-body">
+                        <img src="https://smkn4tsm-frida.vercel.app/_nuxt/toi.BFD6ZBmB.png"  width="20%" height="100">
+                        <h2>TOI</h2>
+                        <p>Teknik Otomasi Industri</p>
+                      </div>
+                    </div>
+                  </div>
+                 </div>
+               </div>
+             </div>
+            <!-- TUTUP SECTION JURUSAN -->
+
+         <x-footer />
